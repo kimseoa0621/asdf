@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>김아무개 - 자기소개</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 800px;
+            width: 100%;
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background: white;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+            color: #667eea;
+            border: 5px solid rgba(255, 255, 255, 0.3);
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 10px;
+        }
+
+        .section p {
+            color: #666;
+            font-size: 1.1em;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill-tag {
+            background: #f0f0f0;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            color: #667eea;
+            border: 2px solid #667eea;
+        }
+
+        .contact {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.1em;
+            color: #666;
+        }
+
+        .contact-item span {
+            color: #667eea;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .header {
+                padding: 40px 20px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            .content {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="profile-img">👤</div>
+            <h1>김아무개</h1>
+            <p class="subtitle">안녕하세요!</p>
+        </div>
+
+        <div class="content">
+            <div class="section">
+                <h2>소개</h2>
+                <p>
+                    안녕하세요, 김아무개입니다. 새로운 것을 배우고 도전하는 것을 좋아합니다.
+                    항상 긍정적인 마인드로 성장하기 위해 노력하고 있습니다.
+                </p>
+            </div>
+
+            <div class="section">
+                <h2>관심사</h2>
+                <div class="skills">
+                    <span class="skill-tag">웹 개발</span>
+                    <span class="skill-tag">디자인</span>
+                    <span class="skill-tag">독서</span>
+                    <span class="skill-tag">여행</span>
+                    <span class="skill-tag">사진</span>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>연락처</h2>
+                <div class="contact">
+                    <div class="contact-item">
+                        <span>📧 이메일:</span> example@email.com
+                    </div>
+                    <div class="contact-item">
+                        <span>📱 전화:</span> 010-XXXX-XXXX
+                    </div>
+                    <div class="contact-item">
+                        <span>🏠 위치:</span> 서울, 대한민국
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
